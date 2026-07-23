@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Uma experiência interativa sobre agricultura familiar e sociologia.">
+  <title>Raízes em Rede | Agricultura Familiar e Sociologia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <nav class="nav container">
+      <a class="brand" href="#inicio"><span>✳</span> raízes em rede</a>
+      <button class="menu-button" aria-label="Abrir navegação">☰</button>
+      <div class="nav-links">
+        <a href="#conexoes">Conexões</a>
+        <a href="#impacto">Impacto</a>
+        <a href="#quiz">Quiz</a>
+      </div>
+    </nav>
+    <div class="hero-content container">
+      <p class="eyebrow">SOCIOLOGIA • CAMPO • COMUNIDADE</p>
+      <h1>Quando a terra<br>vira <em>laço social.</em></h1>
+      <p class="hero-text">Mais que produzir alimentos, ela reúne trabalho familiar, conhecimento local e políticas públicas que conectam campo e cidade.</p>
+      <a class="button button-primary" href="#conexoes">Explore as conexões <span>↓</span></a>
+    </div>
+    <div class="field-lines" aria-hidden="true"></div>
+    <div class="seed seed-one" aria-hidden="true">✦</div>
+    <div class="seed seed-two" aria-hidden="true">✦</div>
+  </header>
+
+  <main>
+    <section class="intro container" id="conexoes">
+      <div>
+        <p class="eyebrow">OLHAR SOCIOLÓGICO</p>
+        <h2>Uma família, muitas relações</h2>
+      </div>
+      <p class="intro-text">A Lei nº 11.326/2006 reconhece a agricultura familiar por critérios como gestão da família, predominância de mão de obra familiar e área de até quatro módulos fiscais. Clique para explorar suas dimensões sociais.</p>
+    </section>
+
+    <section class="data-section container" aria-labelledby="dados-titulo">
+      <div class="data-intro">
+        <p class="eyebrow">RETRATO DO BRASIL</p>
+        <h2 id="dados-titulo">Dados que mostram a dimensão do campo familiar</h2>
+      </div>
+      <div class="data-cards">
+        <article><strong>77%</strong><p>dos estabelecimentos agropecuários brasileiros eram de agricultura familiar no Censo Agropecuário 2017.</p></article>
+        <article><strong>66,3%</strong><p>das pessoas ocupadas em estabelecimentos agropecuários trabalhavam na agricultura familiar em 2017.</p></article>
+        <article><strong>4</strong><p>módulos fiscais é o limite de área previsto na Lei nº 11.326 para a caracterização legal.</p></article>
+      </div>
+      <p class="data-note">Dados do Censo Agropecuário 2017 (IBGE) e da Lei nº 11.326/2006.</p>
+    </section>
+
+    <section class="connections container" aria-label="Mapa de conexões sociais">
+      <div class="map-card">
+        <div class="map-center">Agricultura<br><strong>familiar</strong></div>
+        <button class="connection connection-top active" data-topic="trabalho">Trabalho<br>e família</button>
+        <button class="connection connection-right" data-topic="cultura">Cultura<br>e memória</button>
+        <button class="connection connection-bottom" data-topic="mercado">Mercado<br>e consumo</button>
+        <button class="connection connection-left" data-topic="cooperacao">Cooperação<br>local</button>
+        <span class="line line-top"></span><span class="line line-right"></span>
+        <span class="line line-bottom"></span><span class="line line-left"></span>
+      </div>
+      <article class="topic-card" id="topic-card" aria-live="polite">
+        <span class="topic-number" id="topic-number">01</span>
+        <p class="eyebrow" id="topic-label">TRABALHO E FAMÍLIA</p>
+        <h3 id="topic-title">O trabalho organiza a vida coletiva</h3>
+        <p id="topic-text">Na agricultura familiar, a produção é frequentemente planejada e realizada pela própria família. As tarefas, decisões e conhecimentos circulam entre gerações, unindo trabalho, cuidado e pertencimento.</p>
+      </article>
+    </section>
+
+    <section class="impact" id="impacto">
+      <div class="container impact-grid">
+        <div class="impact-copy">
+          <p class="eyebrow">E SE VOCÊ ESCOLHESSE LOCAL?</p>
+          <h2>Pequenas escolhas movem uma grande rede.</h2>
+          <p>Feiras, cestas e cooperativas podem aproximar produtores e consumidores. Mova o controle e explore uma simulação educativa sobre o dinheiro circulando no próprio território.</p>
+          <label for="familias">Quantas famílias comprando diretamente de produtores locais?</label>
+          <input type="range" min="1" max="100" value="25" id="familias">
+          <div class="range-labels"><span>1 família</span><strong id="familias-valor">25 famílias</strong><span>100 famílias</span></div>
+        </div>
+        <div class="impact-result">
+          <p>Essa rede pode gerar</p>
+          <strong id="renda-valor">R$ 12.500</strong>
+          <span>em circulação local por mês*</span>
+          <div class="result-divider"></div>
+          <p class="result-small"><b id="pessoas-valor">100 pessoas</b> fortalecendo vínculos com a produção de alimentos.</p>
+          <small>*Estimativa educativa: R$ 500 mensais por família em compras diretas.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-section container" id="quiz">
+      <div class="quiz-heading">
+        <p class="eyebrow">TESTE SEU OLHAR</p>
+        <h2>Sociologia no prato</h2>
+        <p>Escolha a alternativa que melhor interpreta a situação.</p>
+      </div>
+      <div class="quiz-card">
+        <span class="quiz-step">QUESTÃO <b id="question-number">1</b> / 3</span>
+        <h3 id="question">Uma feira livre aproxima agricultores e moradores da cidade. Além da venda de produtos, qual processo social acontece ali?</h3>
+        <div class="answers" id="answers"></div>
+        <div class="quiz-feedback" id="quiz-feedback" aria-live="polite"></div>
+        <button class="button button-dark" id="next-question" hidden>Próxima questão →</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div><p><span>✳</span> raízes em rede</p><p>Aprender a enxergar o campo é entender a sociedade.</p></div>
+      <details class="references">
+        <summary>Fontes de pesquisa</summary>
+        <ul>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11326.htm" target="_blank" rel="noopener">Presidência da República — Lei nº 11.326/2006</a></li>
+          <li><a href="https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/25786-em-11-anos-agricultura-familiar-perde-9-5-dos-estabelecimentos-e-2-2-milhoes-de-postos-de-trabalho" target="_blank" rel="noopener">IBGE — Resultados do Censo Agropecuário 2017</a></li>
+          <li><a href="https://www.embrapa.br/pt/tema-agricultura-familiar" target="_blank" rel="noopener">Embrapa — Agricultura familiar</a></li>
+        </ul>
+      </details>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
